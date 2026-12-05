@@ -42,7 +42,7 @@ HOSTS = {
              "description": "GB10, llama-server and host telemetry for gx10 when it runs "
                             "llama.cpp instead of vLLM. Companion to the DGX Spark vLLM dashboard.",
              "tags": ["gx10", "llama.cpp", "nvidia", "gb10"],
-             # --engine vllm: Qwen3.6-35B-A3B via ~/git/qwen36-spark on gx10 (since 2026-10-06;
+             # --engine vllm: Qwen3.6-35B-A3B via ~/work/qwen36-spark on gx10 (since 2026-10-06;
              # Kolibri-1 before that, same job and port label)
              "vllm": {"model": "Qwen3.6-35B-A3B NVFP4 + MTP, 262k ctx (qwen36.service)",
                       "title": "gx10 — GB10 + vLLM", "uid": "gx10-vllm",

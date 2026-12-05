@@ -74,7 +74,7 @@ request), but having both side by side was not worth that.
 ```bash
 docker run --rm -e HF_HOME=/hf -v ~/models/hf:/hf --entrypoint hf \
     vllm/vllm-openai:v0.30.0 download nvidia/Qwen3.6-35B-A3B-NVFP4
-mkdir -p ~/git/qwen36-spark && cp start.sh ~/git/qwen36-spark/
+mkdir -p ~/work/qwen36-spark && cp start.sh ~/work/qwen36-spark/
 sudo cp qwen36.service /etc/systemd/system/
 sudo systemctl daemon-reload && sudo systemctl enable --now qwen36
 ```

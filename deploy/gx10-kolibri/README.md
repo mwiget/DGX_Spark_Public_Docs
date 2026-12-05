@@ -17,7 +17,7 @@ coding through pi, opencode and Claude Code. Replaced Qwen3-Coder-Next
 | Model | Kolibri-1: 78.1B MoE, 3.46B active (384 experts, 6 + 1 shared), 50 layers, Apache-2.0 |
 | Checkpoint | [`iSkye/Kolibri-1-NVFP4-Experts`](https://huggingface.co/iSkye/Kolibri-1-NVFP4-Experts) |
 | Serving | stock `vllm/vllm-openai:v0.30.0` + Aleph Alpha's `aleph-alpha-inference` plugin |
-| Recipe | [15ky3/Kolibri-1-DGX-Spark](https://github.com/15ky3/Kolibri-1-DGX-Spark) @ `4f76c24`, in `~/git/Kolibri-1-DGX-Spark` |
+| Recipe | [15ky3/Kolibri-1-DGX-Spark](https://github.com/15ky3/Kolibri-1-DGX-Spark) @ `4f76c24`, in `~/work/Kolibri-1-DGX-Spark` |
 | Endpoint | `http://gx10:8895/v1` (OpenAI + Anthropic `/v1/messages`), model `kolibri-1` |
 | Unit | `kolibri.service` (disabled since 2026-10-06) |
 | Dashboard | <http://lake1:3001/d/gx10-vllm> |
@@ -66,7 +66,7 @@ sudo systemctl disable --now vllm-coder-next
 ### 2. Recipe and checkpoint
 
 ```bash
-cd ~/git && git clone https://github.com/15ky3/Kolibri-1-DGX-Spark
+cd ~/work && git clone https://github.com/15ky3/Kolibri-1-DGX-Spark
 cd Kolibri-1-DGX-Spark
 cp /path/to/this/dir/kolibri.env .env
 docker run --rm -e HF_HOME=/hf -v ~/models/hf:/hf --entrypoint hf \

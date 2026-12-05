@@ -14,11 +14,11 @@ Wants=network-online.target
 Type=oneshot
 RemainAfterExit=yes
 User=mwiget
-WorkingDirectory=/home/mwiget/git/Kolibri-1-DGX-Spark
+WorkingDirectory=/home/mwiget/work/Kolibri-1-DGX-Spark
 # clear a container left over from a failed or interrupted start
-ExecStartPre=-/home/mwiget/git/Kolibri-1-DGX-Spark/stop.sh --force
-ExecStart=/home/mwiget/git/Kolibri-1-DGX-Spark/start.sh
-ExecStop=/home/mwiget/git/Kolibri-1-DGX-Spark/stop.sh
+ExecStartPre=-/home/mwiget/work/Kolibri-1-DGX-Spark/stop.sh --force
+ExecStart=/home/mwiget/work/Kolibri-1-DGX-Spark/start.sh
+ExecStop=/home/mwiget/work/Kolibri-1-DGX-Spark/stop.sh
 # eager load ~136 s; start.sh itself gives up after WAIT_TIMEOUT=1800 s
 TimeoutStartSec=1900
 TimeoutStopSec=90
